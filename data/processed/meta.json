@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-11-28T13:44:21",
+  "keyword_origin": "paper_backup",
+  "keyword_rows": 105,
+  "api_success": false,
+  "api_reason": "핵심 키워드 API는 실패. View5 minSimilarInfo5와 View7 주소 통계는 resultCode 30(등록되지 않은 서비스키). minRelatedWord·minTopNKeyword(View5–8)는 resultCode 12(서비스 없음). View8 minPrcsInstInfo만 resultCode 200 NORMAL SERVICE였고, 이 응답은 키워드 목록이 아니며 직후 재호출은 동일 키 5분 간격 제한에 걸렸다. 인증키에 예약문자가 없어 인코딩 차이는 원인이 아니다.",
+  "keyword_endpoint": "",
+  "date_from": "20251128",
+  "date_to": "20261128",
+  "boundaries": {
+    "dongs": 19,
+    "focus": [
+      "고덕1동",
+      "고덕2동",
+      "강일동"
+    ],
+    "path": "D:\\gangdong-spatial-welfare\\data\\processed\\gangdong_dong.geojson"
+  },
+  "facility_rows": 12,
+  "river_features": 2,
+  "count_kind": "ordinal_weight"
+}

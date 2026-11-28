@@ -1,0 +1,137 @@
+{
+  "fetched_at": "2026-11-28T13:39:15",
+  "date_from": "20251128",
+  "date_to": "20261128",
+  "api_success": false,
+  "api_reason": "핵심 키워드 API는 실패. View5 minSimilarInfo5와 View7 주소 통계는 resultCode 30(등록되지 않은 서비스키). minRelatedWord·minTopNKeyword(View5–8)는 resultCode 12(서비스 없음). View8 minPrcsInstInfo만 resultCode 200 NORMAL SERVICE였고, 이 응답은 키워드 목록이 아니며 직후 재호출은 동일 키 5분 간격 제한에 걸렸다. 인증키에 예약문자가 없어 인코딩 차이는 원인이 아니다.",
+  "keyword_endpoint": "",
+  "attempts": [
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView8/minRelatedWord8",
+      "kind": "related",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView8/minTopNKeyword8",
+      "kind": "topn",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView8/minPrcsInstInfo",
+      "kind": "inst",
+      "class": "error",
+      "code": "200",
+      "message": "NORMAL SERVICE",
+      "records": 1
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView7/minRelatedWord7",
+      "kind": "related",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView7/minTopNKeyword7",
+      "kind": "topn",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView7/minRisingKeyword7",
+      "kind": "rising",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView7/minPttnStstAddrInfo",
+      "kind": "addr",
+      "class": "auth",
+      "code": "30",
+      "message": "등록되지 않은 서비스키",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView6/minRelatedWord6",
+      "kind": "related",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView6/minTopNKeyword6",
+      "kind": "topn",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView6/minRisingKeyword6",
+      "kind": "rising",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView5/minRelatedWord5",
+      "kind": "related",
+      "class": "missing",
+      "code": "12",
+      "message": "해당 오픈API 서비스가 없거나 폐기됨",
+      "records": 0
+    },
+    {
+      "url": "https://apis.data.go.kr/1140100/minAnalsInfoView5/minSimilarInfo5",
+      "kind": "similar",
+      "class": "auth",
+      "code": "30",
+      "message": "등록되지 않은 서비스키",
+      "records": 0
+    }
+  ],
+  "boundaries": {
+    "ok": true,
+    "count": 19,
+    "source": "https://raw.githubusercontent.com/vuski/admdongkor/master/ver20261001/HangJeongDong_ver20261001.geojson",
+    "names": [
+      "서울특별시 강동구 상일제2동",
+      "서울특별시 강동구 상일제1동",
+      "서울특별시 강동구 명일1동",
+      "서울특별시 강동구 명일2동",
+      "서울특별시 강동구 고덕1동",
+      "서울특별시 강동구 고덕2동",
+      "서울특별시 강동구 암사2동",
+      "서울특별시 강동구 암사3동",
+      "서울특별시 강동구 천호1동",
+      "서울특별시 강동구 천호3동",
+      "서울특별시 강동구 성내1동",
+      "서울특별시 강동구 성내2동",
+      "서울특별시 강동구 성내3동",
+      "서울특별시 강동구 둔촌1동",
+      "서울특별시 강동구 둔촌2동",
+      "서울특별시 강동구 암사1동",
+      "서울특별시 강동구 천호2동",
+      "서울특별시 강동구 길동",
+      "서울특별시 강동구 강일동"
+    ]
+  },
+  "facilities": {
+    "facilities": 12,
+    "river_features": 2,
+    "facility_source": "nominatim+overpass"
+  }
+}

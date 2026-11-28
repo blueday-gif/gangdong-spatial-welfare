@@ -1,0 +1,13 @@
+﻿name,category,lat,lon,address,source,layer,area,note,in_gangdong,in_focus
+강일 리버파크 2단지,공동주택,37.5694048,127.1760627,"강일리버파크2단지, 68, 강일동, 강동구, 서울특별시, 05208, 대한민국",OpenStreetMap Nominatim,riverpark,고덕·강일,논문 실증 대상 공동주택,True,True
+망월천 분절 구간,하천,37.55888925,127.17901359999999,,OpenStreetMap Overpass,mangwolcheon,고덕·강일,"OSM 망월천 선형이 둘 이상이라, 끝점 사이가 가장 먼 지점을 분절 관찰점으로 표시",True,True
+강일초등학교,학교,37.5650179,127.1772487,"강일초등학교, 24, 아리수로98길, 강일동, 강동구, 서울특별시, 05213, 대한민국",OpenStreetMap Nominatim,community,고덕·강일,,True,True
+고덕초등학교,학교,37.5612984,127.1678467,"고덕초등학교, 고덕로83길, 고덕동, 고덕2동, 강동구, 서울특별시, 05206, 대한민국",OpenStreetMap Nominatim,community,고덕·강일,,True,True
+해공도서관,도서관,37.5440238,127.1256481,"강동구립 해공도서관, 702, 올림픽로, 천호동, 천호2동, 강동구, 서울특별시, 05324, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+일자산해맞이공원,공원,37.5279575,127.1500345,"일자산해맞이공원, 둔촌2동, 강동구, 서울특별시, 경기도, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+명일근린공원,공원,37.5481817,127.162747,"명일근린공원, 상일1동, 강동구, 서울특별시, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+둔촌 어린이 공원,공원,37.5314295,127.1432703,"둔촌 어린이 공원, 둔촌동, 둔촌2동, 강동구, 서울특별시, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+명일동 미관광장 공원,공원,37.5536094,127.1547995,"명일동 미관광장 공원, 명일동, 명일2동, 강동구, 서울특별시, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+광나루 공원,공원,37.5501792,127.1253179,"광나루 공원, 암사2동, 강동구, 서울특별시, 대한민국",OpenStreetMap Nominatim,community,강동구,,True,False
+강일 다솜 어린이 공원,공원,37.5686379,127.1748047,"강일 다솜 어린이 공원, 아리수로93길, 강일동, 강동구, 서울특별시, 05210, 대한민국",OpenStreetMap Nominatim,community,고덕·강일,,True,True
+고덕강일지구,공공주택지구,37.565641637687,127.1636449731378,고덕1동·고덕2동·강일동,행정동 경계 중심,district,고덕·강일,고덕1동·고덕2동·강일동 경계의 중심점,True,True

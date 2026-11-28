@@ -1,0 +1,44 @@
+[2026-11-28T13:39:15] 수집 시작. 검색 기간 20251128~20261128. 호출 상한 24.
+[2026-11-28T13:39:15] 인증키는 퍼센트 인코딩이 필요 없는 형태입니다.
+[2026-11-28T13:39:15] GET https://apis.data.go.kr/1140100/minAnalsInfoView8/minRelatedWord8 params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50'}
+[2026-11-28T13:39:16] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:16] GET https://apis.data.go.kr/1140100/minAnalsInfoView8/minTopNKeyword8 params={'dataType': 'json', 'target': 'pttn', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50', 'mainSubCode': '3240000', 'searchword': '강동구'}
+[2026-11-28T13:39:17] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:17] GET https://apis.data.go.kr/1140100/minAnalsInfoView8/minPrcsInstInfo params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'mainSubCode': '3240000', 'searchOption': 'B0060005', 'omitDuplicate': 'false'}
+[2026-11-28T13:39:24] HTTP 200 resultCode=200 class=error records=1 msg=NORMAL SERVICE
+[2026-11-28T13:39:24] GET https://apis.data.go.kr/1140100/minAnalsInfoView7/minRelatedWord7 params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50'}
+[2026-11-28T13:39:25] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:25] GET https://apis.data.go.kr/1140100/minAnalsInfoView7/minTopNKeyword7 params={'dataType': 'json', 'target': 'pttn', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50', 'mainSubCode': '3240000', 'searchword': '강동구'}
+[2026-11-28T13:39:25] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:25] GET https://apis.data.go.kr/1140100/minAnalsInfoView7/minRisingKeyword7 params={'dataType': 'json', 'target': 'pttn', 'analysisTime': '2026112709', 'maxResult': '50', 'brtcNameAKeyword': '강동구'}
+[2026-11-28T13:39:26] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:26] GET https://apis.data.go.kr/1140100/minAnalsInfoView7/minPttnStstAddrInfo params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'mainSubCode': '3240000', 'searchOption': 'B0060005', 'omitDuplicate': 'false'}
+[2026-11-28T13:39:27] HTTP 403 resultCode=30 class=auth records=0 msg=등록되지 않은 서비스키
+[2026-11-28T13:39:27] 인증키에 예약문자가 없어 인코딩/디코딩 문자열은 동일합니다. 인코딩 차이로 보지 않습니다.
+[2026-11-28T13:39:27] minAnalsInfoView7 는 이 인증키로 승인되지 않았거나 키가 거절되었습니다. 같은 서비스의 나머지 오퍼레이션은 건너뜁니다.
+[2026-11-28T13:39:27] GET https://apis.data.go.kr/1140100/minAnalsInfoView6/minRelatedWord6 params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50'}
+[2026-11-28T13:39:27] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:27] GET https://apis.data.go.kr/1140100/minAnalsInfoView6/minTopNKeyword6 params={'dataType': 'json', 'target': 'pttn', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50', 'mainSubCode': '3240000', 'searchword': '강동구'}
+[2026-11-28T13:39:28] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:28] GET https://apis.data.go.kr/1140100/minAnalsInfoView6/minRisingKeyword6 params={'dataType': 'json', 'target': 'pttn', 'analysisTime': '2026112709', 'maxResult': '50', 'brtcNameAKeyword': '강동구'}
+[2026-11-28T13:39:29] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:29] GET https://apis.data.go.kr/1140100/minAnalsInfoView5/minRelatedWord5 params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'dateFrom': '20251128', 'dateTo': '20261128', 'resultCount': '50'}
+[2026-11-28T13:39:30] HTTP 400 resultCode=12 class=missing records=0 msg=해당 오픈API 서비스가 없거나 폐기됨
+[2026-11-28T13:39:30] GET https://apis.data.go.kr/1140100/minAnalsInfoView5/minSimilarInfo5 params={'dataType': 'json', 'target': 'pttn', 'searchword': '강동구', 'startPos': '1', 'retCount': '40'}
+[2026-11-28T13:39:31] HTTP 403 resultCode=30 class=auth records=0 msg=등록되지 않은 서비스키
+[2026-11-28T13:39:31] 인증키에 예약문자가 없어 인코딩/디코딩 문자열은 동일합니다. 인코딩 차이로 보지 않습니다.
+[2026-11-28T13:39:31] minAnalsInfoView5 는 이 인증키로 승인되지 않았거나 키가 거절되었습니다. 같은 서비스의 나머지 오퍼레이션은 건너뜁니다.
+[2026-11-28T13:39:31] 검색어 기준 키워드를 돌려주는 엔드포인트를 찾지 못했습니다.
+[2026-11-28T13:39:31] 저장 gangdong_keywords_raw: 0행
+[2026-11-28T13:39:31] 저장 godeok_gangil_keywords_raw: 0행
+[2026-11-28T13:39:31] API 키워드 수집 실패. 논문 백업 표본을 사용합니다. 원인: 인증키가 해당 오퍼레이션에 승인되지 않았거나 거절되었습니다 (resultCode 30 계열).
+[2026-11-28T13:39:31] 논문 백업 표본 저장 fallback_paper_keywords.csv: 105행
+[2026-11-28T13:39:31] 행정동 경계 다운로드: https://raw.githubusercontent.com/vuski/admdongkor/master/ver20261001/HangJeongDong_ver20261001.geojson
+[2026-11-28T13:39:34] 강동구 행정동 19개 저장: 서울특별시 강동구 상일제2동, 서울특별시 강동구 상일제1동, 서울특별시 강동구 명일1동, 서울특별시 강동구 명일2동, 서울특별시 강동구 고덕1동, 서울특별시 강동구 고덕2동, 서울특별시 강동구 암사2동, 서울특별시 강동구 암사3동, 서울특별시 강동구 천호1동, 서울특별시 강동구 천호3동, 서울특별시 강동구 성내1동, 서울특별시 강동구 성내2동, 서울특별시 강동구 성내3동, 서울특별시 강동구 둔촌1동, 서울특별시 강동구 둔촌2동, 서울특별시 강동구 암사1동, 서울특별시 강동구 천호2동, 서울특별시 강동구 길동, 서울특별시 강동구 강일동
+[2026-11-28T13:39:36] Overpass 시설 조회 실패: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter
+[2026-11-28T13:40:08] 망월천 선형 2개
+[2026-11-28T13:40:13] Nominatim 결과 없음: 고덕강일 공공주택지구
+[2026-11-28T13:40:15] Nominatim 결과 없음: 고덕강일지구 강동구
+[2026-11-28T13:40:15] 실증 좌표를 확정하지 못함: 고덕강일지구
+[2026-11-28T13:40:15] 시설 2행, 망월천 피처 2개 저장
+[2026-11-28T13:40:15] 수집 종료. API 성공=False 호출수=12

@@ -1,0 +1,106 @@
+﻿keyword,region,query,data_origin,count,topic,table_ref,count_kind,endpoint,note,tag,rank
+주차,강동구,강동구,paper_backup,500,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,1
+불법주정차,강동구,강동구,paper_backup,490,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,2
+소음,강동구,강동구,paper_backup,480,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,3
+층간소음,강동구,강동구,paper_backup,470,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,4
+흡연,강동구,강동구,paper_backup,460,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,5
+쓰레기,강동구,강동구,paper_backup,450,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,6
+악취,강동구,강동구,paper_backup,440,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,7
+아파트,강동구,강동구,paper_backup,430,입주·계약,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,8
+재건축,강동구,강동구,paper_backup,420,청약·분양,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,9
+공사,강동구,강동구,paper_backup,410,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,10
+도로,강동구,강동구,paper_backup,400,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,11
+인도,강동구,강동구,paper_backup,390,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,12
+횡단보도,강동구,강동구,paper_backup,380,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,13
+신호등,강동구,강동구,paper_backup,370,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,14
+버스,강동구,강동구,paper_backup,360,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,15
+과속,강동구,강동구,paper_backup,350,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,16
+cctv,강동구,강동구,paper_backup,340,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,17
+가로등,강동구,강동구,paper_backup,330,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,18
+공원,강동구,강동구,paper_backup,320,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,19
+어린이집,강동구,강동구,paper_backup,310,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,20
+도서관,강동구,강동구,paper_backup,300,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,21
+학교,강동구,강동구,paper_backup,290,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,22
+놀이터,강동구,강동구,paper_backup,280,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,23
+경로당,강동구,강동구,paper_backup,270,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,24
+육교,강동구,강동구,paper_backup,260,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,25
+커뮤니티,강동구,강동구,paper_backup,250,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,26
+세탁실,강동구,강동구,paper_backup,240,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,27
+복지관,강동구,강동구,paper_backup,230,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,28
+고덕,강동구,강동구,paper_backup,220,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,29
+강일,강동구,강동구,paper_backup,210,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,30
+명일,강동구,강동구,paper_backup,200,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,31
+둔촌,강동구,강동구,paper_backup,190,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,32
+암사,강동구,강동구,paper_backup,180,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,33
+천호,강동구,강동구,paper_backup,170,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,34
+성내,강동구,강동구,paper_backup,160,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,35
+길동,강동구,강동구,paper_backup,150,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,36
+상일,강동구,강동구,paper_backup,140,기타,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,37
+미세먼지,강동구,강동구,paper_backup,130,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,38
+침수,강동구,강동구,paper_backup,120,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,39
+하수,강동구,강동구,paper_backup,110,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,40
+제설,강동구,강동구,paper_backup,100,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,41
+현수막,강동구,강동구,paper_backup,90,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,42
+반려동물,강동구,강동구,paper_backup,80,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,43
+음식점,강동구,강동구,paper_backup,70,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,44
+배달,강동구,강동구,paper_backup,60,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,45
+보도블록,강동구,강동구,paper_backup,50,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,46
+보안등,강동구,강동구,paper_backup,40,교통·기반시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,47
+단속,강동구,강동구,paper_backup,30,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,48
+민원,강동구,강동구,paper_backup,20,일반 생활민원,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,49
+주민센터,강동구,강동구,paper_backup,10,공간복지·커뮤니티시설,Table 2,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,50
+하자보수,고덕·강일,강일,paper_backup,300,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,1
+강일리버파크,고덕·강일,강일,paper_backup,290,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,2
+입주,고덕·강일,강일,paper_backup,280,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,3
+계약,고덕·강일,강일,paper_backup,270,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,4
+분양,고덕·강일,강일,paper_backup,260,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,5
+청약,고덕·강일,강일,paper_backup,250,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,6
+누수,고덕·강일,강일,paper_backup,240,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,7
+결로,고덕·강일,강일,paper_backup,230,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,8
+마루,고덕·강일,강일,paper_backup,220,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,9
+인터폰,고덕·강일,강일,paper_backup,210,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,10
+옵션,고덕·강일,강일,paper_backup,200,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,11
+발코니,고덕·강일,강일,paper_backup,190,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,12
+명칭변경,고덕·강일,강일,paper_backup,180,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,13
+공공분양,고덕·강일,강일,paper_backup,170,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,14
+무순위,고덕·강일,강일,paper_backup,160,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,15
+망월천,고덕·강일,강일,paper_backup,150,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,16
+공원,고덕·강일,강일,paper_backup,140,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,17
+어린이집,고덕·강일,강일,paper_backup,130,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,18
+놀이터,고덕·강일,강일,paper_backup,120,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,19
+경로당,고덕·강일,강일,paper_backup,110,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,20
+세탁실,고덕·강일,강일,paper_backup,100,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,21
+학교,고덕·강일,강일,paper_backup,90,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,22
+도서관,고덕·강일,강일,paper_backup,80,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,23
+육교,고덕·강일,강일,paper_backup,70,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,24
+커뮤니티,고덕·강일,강일,paper_backup,60,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,25
+소음,고덕·강일,강일,paper_backup,50,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,26
+주차,고덕·강일,강일,paper_backup,40,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,27
+흡연,고덕·강일,강일,paper_backup,30,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,28
+공사차량,고덕·강일,강일,paper_backup,20,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,29
+잔금,고덕·강일,강일,paper_backup,10,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,30
+하자보수,고덕·강일,고덕,paper_backup,250,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,1
+누수,고덕·강일,고덕,paper_backup,240,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,2
+결로,고덕·강일,고덕,paper_backup,230,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,3
+균열,고덕·강일,고덕,paper_backup,220,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,4
+도배,고덕·강일,고덕,paper_backup,210,하자보수,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,5
+입주,고덕·강일,고덕,paper_backup,200,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,6
+계약,고덕·강일,고덕,paper_backup,190,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,7
+중도금,고덕·강일,고덕,paper_backup,180,입주·계약,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,8
+청약,고덕·강일,고덕,paper_backup,170,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,9
+분양,고덕·강일,고덕,paper_backup,160,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,10
+특별공급,고덕·강일,고덕,paper_backup,150,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,11
+명칭변경,고덕·강일,고덕,paper_backup,140,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,12
+고덕그라시움,고덕·강일,고덕,paper_backup,130,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,13
+고덕아르테온,고덕·강일,고덕,paper_backup,120,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,14
+고덕센트럴푸르지오,고덕·강일,고덕,paper_backup,110,아파트 명칭 변경,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,15
+모델하우스,고덕·강일,고덕,paper_backup,100,청약·분양,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,16
+공사,고덕·강일,고덕,paper_backup,90,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,17
+소음,고덕·강일,고덕,paper_backup,80,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,18
+주차,고덕·강일,고덕,paper_backup,70,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,general_complaint,19
+먼지,고덕·강일,고덕,paper_backup,60,일반 생활민원,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,other,20
+학교,고덕·강일,고덕,paper_backup,50,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,21
+어린이집,고덕·강일,고덕,paper_backup,40,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,22
+공원,고덕·강일,고덕,paper_backup,30,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,23
+육교,고덕·강일,고덕,paper_backup,20,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,24
+도서관,고덕·강일,고덕,paper_backup,10,공간복지·커뮤니티시설,Table 4,ordinal_weight,,논문 Table 2·4·5의 주제 구조를 재현한 백업 표본입니다. count는 순위 가중치이며 원표의 셀 빈도를 복원한 값이 아닙니다.,spatial_welfare,25

@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#0F6E6E"
+backgroundColor = "#F7F5F2"
+secondaryBackgroundColor = "#E7F0EF"
+textColor = "#1C2B2B"
+linkColor = "#0B5E5E"
+borderColor = "#D3E2E0"
+baseRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "'Noto Sans KR':https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"
+headingFont = "'Noto Sans KR':https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@600;700&display=swap"
+baseFontSize = 15
+paddingTop = "0.75rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#0F6E6E", "#C4652A", "#1F4E5F", "#5C6B73", "#2A9D8F", "#9B3A2F", "#E9C46A", "#457B9D"]
+chartSequentialColors = ["#F0FDFA", "#CCFBF1", "#99F6E4", "#5EEAD4", "#2DD4BF", "#14B8A6", "#0F766E", "#115E59", "#134E4A", "#042F2E"]
+dataframeBorderColor = "#D3E2E0"
+dataframeHeaderBackgroundColor = "#E7F0EF"
+dataframeHeaderTextColor = "#1C2B2B"
+
+[theme.sidebar]
+backgroundColor = "#E7F0EF"
+secondaryBackgroundColor = "#F7F5F2"
+textColor = "#1C2B2B"
+borderColor = "#D3E2E0"
